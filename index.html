@@ -1,466 +1,507 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru" data-theme="light" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-
+    <title>Speak — сессии с психологом онлайн</title>
     <link
       href="https://cdn.jsdelivr.net/npm/daisyui@5"
       rel="stylesheet"
       type="text/css"
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-brand: #00918f;
+      }
+      :root[data-theme="light"] {
+        --color-primary: #00918f;
+        --color-primary-content: #fff;
+      }
+      section[id] {
+        scroll-margin-top: 100px;
+      }
+    </style>
   </head>
   <body>
-    <header class="px-[30px] py-[30px]">
+    <header class="sticky top-0 z-20 bg-base-100/95 shadow-sm backdrop-blur">
       <div
-        class="max-w-[1236px] katta container w-full mx-auto flex items-center justify-between gap-[5px]"
+        class="mx-auto w-full max-w-[1236px] px-5 flex items-center gap-3 py-4"
       >
-        <a href=""
+        <a href="#"
           ><img
-            class="max-[445px]:max-w-[100px] max-w-[180px]"
+            class="w-full max-w-[90px] sm:max-w-[150px]"
             src="./images/logo.png"
-            alt=""
+            alt="Speak"
         /></a>
-        <ul class="flex items-center gap-5 max-[620px]:hidden">
-          <li><a href="">About us</a></li>
-          <li><a href="">Blog</a></li>
-          <li><a href="">Contact</a></li>
+        <ul class="menu menu-horizontal mx-auto hidden md:flex">
+          <li><a href="#about">About us</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-        <div class="">
-          <select name="" id="" class="border-none">
-            <option value="">En</option>
-            <option value="">Ru</option>
-            <option value="">Uz</option>
+        <div class="ml-auto flex items-center gap-2 md:ml-0">
+          <select class="select select-ghost w-20" aria-label="Язык">
+            <option>En</option>
+            <option selected>Ru</option>
+            <option>Uz</option>
           </select>
-          <button
-            class="hover:bg-[#00CDAC] duration-[0.3s] ml-2 bg-[#00B9B6] py-2 px-6 text-[white] rounded-[10px]"
-          >
-            Войти
-          </button>
+          <button type="button" class="btn btn-primary">Войти</button>
+          <details class="dropdown dropdown-end md:hidden">
+            <summary
+              class="btn btn-ghost btn-square text-2xl"
+              aria-label="Меню"
+            >
+              ☰
+            </summary>
+            <ul
+              class="menu dropdown-content mt-2 w-48 rounded-box bg-base-100 shadow-lg"
+            >
+              <li><a href="#about">About us</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </details>
         </div>
-        <button
-          class="rotate-[90deg] hidden max-[620px]:block text-[30px] font-bold"
-        >
-          |||
-        </button>
       </div>
     </header>
-    <main class="px-[30px] py-[30px]">
-      <section>
-        <div
-          class="max-[1040px]:block katta container max-w-[1236px] w-full mx-auto flex items-center justify-between"
-        >
-          <div class="max-[1040px]:text-center mb-15">
-            <p class="text-[#00B9B6]">+300 прошедших отбор психологов</p>
-            <h1 class="text-[52px] font-bold pt-[10px] pb-[50px]">
-              Сессии с психологом Онлайн
-            </h1>
-            <button
-              class="hover:bg-[#00CDAC] duration-[0.3s] ml-2 bg-[#00B9B6] py-2 px-6 text-[white] rounded-[10px]"
-            >
-              Начать беседу
-            </button>
-          </div>
-          <img
-            class="max-w-[700px] w-full mx-auto"
-            src="./images/hero.png"
-            alt=""
-          />
+
+    <main class="space-y-20 py-10 md:space-y-28">
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid items-center gap-8 text-center lg:grid-cols-2 lg:text-left"
+      >
+        <div>
+          <p class="font-semibold text-brand">
+            +300 прошедших отбор психологов
+          </p>
+          <h1
+            class="mt-3 mb-8 text-4xl font-bold text-balance md:text-[52px] md:leading-tight"
+          >
+            Сессии с психологом Онлайн
+          </h1>
+          <a class="btn btn-primary btn-lg" href="#prices">Начать беседу</a>
         </div>
+        <img
+          class="mx-auto w-full max-w-[700px]"
+          src="./images/hero.png"
+          alt="Онлайн-сессия с психологом"
+        />
       </section>
-      <section>
-        <div
-          class="max-[1210px]:block katta max-w-[1236px] w-full mx-auto flex items-center gap-10"
-        >
-          <img
-            class="max-[1210px]:mx-auto max-w-[700px] w-full"
-            src="./images/image.png"
-            alt=""
-          />
-          <div class="mx-auto">
-            <h2 class="text-[30px] font-bold">
-              Скачайте бесплатно приложение SPEAK
-            </h2>
-            <div class="flex items-center mx-auto">
-              <img
-                class="max-w-[140px] w-full"
-                src="./images/logo2.png"
-                alt=""
-              />
-              <div class="pb-5">
-                <p class="font-bold text-[#00B9B6] text-[20px]">Speak</p>
-                <p>онлайн сессии с психологом доступно для iOS и Android</p>
-              </div>
-            </div>
-            <div class="flex items-center gap-[30px] px-auto">
-              <div
-                class="flex items-center bg-blue-950 rounded-[10px] p-2 gap-5 text-white max-w-[300px]"
-              >
-                <img src="./images/olma.png" alt="" />
-                <div class="mx-auto">
-                  <p class="">Download on the</p>
-                  <h2 class="block font-bold text-[18px]">App Store</h2>
-                </div>
-              </div>
-              <div
-                class="flex items-center bg-blue-950 rounded-[10px] p-2 gap-5 text-white max-w-[300px]"
-              >
-                <img src="./images/image copy.png" alt="" />
-                <div class="">
-                  <p class="">Get in on</p>
-                  <h2 class="block font-bold text-[18px]">Google Play</h2>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section>
-        <div
-          class="max-[1100px]:grid-cols-4 max-[850px]:grid-cols-3 max-[700px]:grid-cols-2 max-[450px]:grid-cols-1 max-w-[1236px] w-full mx-auto grid grid-cols-5 gap-[30px]"
-        >
-          <div class="p-3 rounded w-full max-w-[200px] mx-auto">
-            <img src="./images/aka.png" alt="" />
-            <p>Илья Благов</p>
-            <p>⭐⭐⭐⭐⭐</p>
-          </div>
-          <div class="p-3 rounded w-full max-w-[200px] mx-auto">
-            <img src="./images/aka.png" alt="" />
-            <p>Илья Благов</p>
-            <p>⭐⭐⭐⭐⭐</p>
-          </div>
-          <div class="p-3 rounded w-full max-w-[200px] mx-auto">
-            <img src="./images/aka.png" alt="" />
-            <p>Илья Благов</p>
-            <p>⭐⭐⭐⭐⭐</p>
-          </div>
-          <div class="p-3 rounded w-full max-w-[200px] mx-auto">
-            <img src="./images/aka.png" alt="" />
-            <p>Илья Благов</p>
-            <p>⭐⭐⭐⭐⭐</p>
-          </div>
-          <div class="p-3 rounded w-full max-w-[200px] mx-auto">
-            <img src="./images/aka.png" alt="" />
-            <p>Илья Благов</p>
-            <p>⭐⭐⭐⭐⭐</p>
-          </div>
-        </div>
-      </section>
-      <section>
-        <div class="mx-auto max-w-[1236px] w-full">
-          <div class="max-[940px]:block flex items-center justify-between">
-            <div class="mx-auto">
-              <h2 class="text-[24px] font-bold mx-auto">Поможем вам</h2>
-              <div class="px-auto">
-                <ul class="px-auto">
-                  <li class="flex gap-2 items-center mb-2">
-                    <img src="./images/image copy 2.png" alt="" />Разрешить
-                    причины сложных отношений с партнером
-                  </li>
-                  <li class="flex gap-2 items-center mb-2">
-                    <img src="./images/image copy 2.png" alt="" />Снять или
-                    снизить остроту переживаний
-                  </li>
-                  <li class="flex gap-2 items-center mb-2">
-                    <img src="./images/image copy 2.png" alt="" />Справиться с
-                    выгоранием на работе и найти мотивацию
-                  </li>
-                  <li class="flex gap-2 items-center mb-2">
-                    <img src="./images/image copy 2.png" alt="" />Понять себя в
-                    отношениях с близкими людьми
-                  </li>
-                  <li class="flex gap-2 items-center mb-2">
-                    <img src="./images/image copy 2.png" alt="" />Найти себя и
-                    понимать свои желания
-                  </li>
-                  <li class="flex gap-2 items-center mb-2">
-                    <img src="./images/image copy 2.png" alt="" />Исследовать и
-                    управлять изменениями в своей жизни
-                  </li>
-                </ul>
-              </div>
-            </div>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid items-center gap-10 text-center lg:grid-cols-2 lg:text-left"
+        id="about"
+      >
+        <img
+          class="mx-auto w-full max-w-[700px]"
+          src="./images/image.png"
+          alt="Приложение Speak"
+        />
+        <div>
+          <h2 class="text-2xl font-bold text-balance md:text-3xl">
+            Скачайте бесплатно приложение SPEAK
+          </h2>
+          <div
+            class="my-5 flex items-center justify-center gap-3 lg:justify-start"
+          >
             <img
-              class="max-w-[500px] w-full mx-auto"
-              src="./images/image copy 3.png"
-              alt=""
+              class="w-full max-w-[110px]"
+              src="./images/logo2.png"
+              alt="Speak"
             />
+            <div class="text-left">
+              <p class="text-xl font-bold text-brand">Speak</p>
+              <p>онлайн сессии с психологом доступно для iOS и Android</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap justify-center gap-4 lg:justify-start">
+            <a
+              class="flex min-w-[180px] items-center gap-4 rounded-xl bg-blue-950 px-4 py-2 text-white transition hover:-translate-y-1"
+              href="#"
+            >
+              <img src="./images/olma.png" alt="" /><span
+                ><span class="block text-xs">Download on the</span
+                ><span class="block text-lg font-bold">App Store</span></span
+              >
+            </a>
+            <a
+              class="flex min-w-[180px] items-center gap-4 rounded-xl bg-blue-950 px-4 py-2 text-white transition hover:-translate-y-1"
+              href="#"
+            >
+              <img src="./images/image copy.png" alt="" /><span
+                ><span class="block text-xs">Get it on</span
+                ><span class="block text-lg font-bold">Google Play</span></span
+              >
+            </a>
           </div>
         </div>
       </section>
-      <section>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-5"
+      >
+        <article
+          class="rounded-2xl bg-base-200 p-3 text-center transition hover:-translate-y-1 hover:shadow-lg"
+        >
+          <img class="mx-auto" src="./images/aka.png" alt="Илья Благов" />
+          <p class="mt-2 font-semibold">Илья Благов</p>
+          <p class="text-sm" aria-label="5 из 5">⭐⭐⭐⭐⭐</p>
+        </article>
+        <article
+          class="rounded-2xl bg-base-200 p-3 text-center transition hover:-translate-y-1 hover:shadow-lg"
+        >
+          <img class="mx-auto" src="./images/aka.png" alt="Илья Благов" />
+          <p class="mt-2 font-semibold">Илья Благов</p>
+          <p class="text-sm" aria-label="5 из 5">⭐⭐⭐⭐⭐</p>
+        </article>
+        <article
+          class="rounded-2xl bg-base-200 p-3 text-center transition hover:-translate-y-1 hover:shadow-lg"
+        >
+          <img class="mx-auto" src="./images/aka.png" alt="Илья Благов" />
+          <p class="mt-2 font-semibold">Илья Благов</p>
+          <p class="text-sm" aria-label="5 из 5">⭐⭐⭐⭐⭐</p>
+        </article>
+        <article
+          class="rounded-2xl bg-base-200 p-3 text-center transition hover:-translate-y-1 hover:shadow-lg"
+        >
+          <img class="mx-auto" src="./images/aka.png" alt="Илья Благов" />
+          <p class="mt-2 font-semibold">Илья Благов</p>
+          <p class="text-sm" aria-label="5 из 5">⭐⭐⭐⭐⭐</p>
+        </article>
+        <article
+          class="rounded-2xl bg-base-200 p-3 text-center transition hover:-translate-y-1 hover:shadow-lg"
+        >
+          <img class="mx-auto" src="./images/aka.png" alt="Илья Благов" />
+          <p class="mt-2 font-semibold">Илья Благов</p>
+          <p class="text-sm" aria-label="5 из 5">⭐⭐⭐⭐⭐</p>
+        </article>
+      </section>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid items-center gap-10 lg:grid-cols-2"
+      >
+        <div>
+          <h2 class="text-2xl font-bold text-balance md:text-3xl mb-5">
+            Поможем вам
+          </h2>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>Разрешить причины сложных отношений с партнером</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>Снять или снизить остроту переживаний</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>Справиться с выгоранием на работе и найти мотивацию</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>Понять себя в отношениях с близкими людьми</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>Найти себя и понимать свои желания</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>Исследовать и управлять изменениями в своей жизни</span>
+            </li>
+          </ul>
+        </div>
+        <img
+          class="mx-auto w-full max-w-[500px]"
+          src="./images/image copy 3.png"
+          alt=""
+        />
+      </section>
+
+      <section class="mx-auto w-full max-w-[1236px] px-5">
         <div
-          class="max-[800px]:block px-auto mt-50 max-w-[1236px] w-full mx-auto bg-[#00B9B61A] flex items-center py-5 rounded-xl justify-evenly"
+          class="grid items-center gap-8 rounded-3xl bg-[#00B9B61A] p-6 text-center lg:mt-24 lg:grid-cols-2"
         >
           <img
-            class="max-w-[400px] mx-auto w-full mt-[-100px]"
+            class="mx-auto w-full max-w-[400px] lg:-mt-28"
             src="./images/image copy 4.png"
             alt=""
           />
-          <div class="text-center">
-            <h3 class="text-[30px] font-bold mb-5">
-              Преимущества онлайн сессий с психологом
-            </h3>
-            <h4 class="text-[20px] font-bold">Занимайтесь где и как удобно</h4>
-            <p class="mb-5">Дома или в поездке и в любом часовом поясе</p>
-            <h4 class="text-[20px] font-bold">
-              Меньше забот- больше мотивации
-            </h4>
-            <p class="mb-5">Не тратьте время на дорогу и управляйте</p>
-            <h4 class="text-[20px] font-bold">Доверяйте себе</h4>
-            <p class="mb-5">Выбирайте среди проверенных психологов</p>
-          </div>
-        </div>
-      </section>
-      <section>
-        <div
-          class="max-[950px]:block max-w-[1236px] mt-[100px] w-full mx-auto flex items-center"
-        >
-          <div class="text-center">
-            <h2 class="text-[30px] font-bold">Как мы отбираем специалистов?</h2>
-            <p class="text-[#00B9B6]">
-              Отбор проходят меньше 10% специаллистов
-            </p>
-
-            <div class="">
-              <h3 class="text-[24px] font-bold">Документы об образовании</h3>
-              <p>
-                Обязательно иметь высшее психологическое образование и
-                сертификаты для ведения психотерапии
-              </p>
-            </div>
-            <div class="">
-              <h3 class="text-[24px] font-bold">Документы об образовании</h3>
-              <p>
-                Обязательно иметь высшее психологическое образование и
-                сертификаты для ведения психотерапии
-              </p>
-            </div>
-            <div class="">
-              <h3 class="text-[24px] font-bold">Документы об образовании</h3>
-              <p>
-                Обязательно иметь высшее психологическое образование и
-                сертификаты для ведения психотерапии
-              </p>
-            </div>
-          </div>
-          <img
-            class="mx-auto max-w-[500px] w-full"
-            src="./images/image copy 5.png"
-            alt=""
-          />
-        </div>
-      </section>
-      <section>
-        <div
-          class="max-[900px]:block max-w-[1236px] w-full mx-auto flex items-center justify-evenly"
-        >
-          <img
-            class="max-w-[700px] px-5 w-full"
-            src="./images/image.png"
-            alt=""
-          />
-          <div class="text-center">
-            <div class="">
-              <h2 class="text-[30px] font-bold text-[#FFA800]">900 +</h2>
-              <p>регистраций вчера</p>
-            </div>
-            <div class="">
-              <h2 class="text-[30px] font-bold text-[#FFA800]">75 000 +</h2>
-              <p>проведено сессий</p>
-            </div>
-            <div class="">
-              <h2 class="text-[30px] font-bold text-[#FFA800]">354 +</h2>
-              <p>психологов</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section>
-        <div
-          class="max-[750px]:block mt-[60px] max-w-[1236px] w-full mx-auto flex items-center gap-[20px] justify-evenly"
-        >
-          <div
-            class="mb-5 mx-auto flex items-center max-w-[600px] py-[10px] bg-gray-100 p-3 rounded-[10px]"
-          >
-            <img
-              class="max-w-[60px] gap-[10px]"
-              src="./images/calendar.png"
-              alt=""
-            />
-            <div class="">
-              <h3 class="text-[25px] font-bold">Подбор</h3>
-              <p>Подбор с возможностью бронирование сессии на будущее</p>
-            </div>
-          </div>
-          <div
-            class="flex mx-auto items-center max-w-[600px] mb-5 py-[10px] bg-gray-100 p-3 rounded-[10px]"
-          >
-            <img
-              class="max-w-[60px] gap-[10px]"
-              src="./images/calendar2.png"
-              alt=""
-            />
-            <div class="">
-              <h3 class="text-[25px] font-bold">Подбор</h3>
-              <p>Подбор с возможностью начала сессии “здесь и сейчас”</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="py-[60px]">
-        <div
-          class="max-[950px]:block max-w-[1236px] w-full mx-auto flex items-center justify-evenly"
-        >
-          <div
-            class="bg-[#00B9B61A] p-3 max-w-[400px] mx-auto w-full rounded-xl"
-          >
-            <p>24 часа чата</p>
-            <div class="flex items-center gap-[5px]">
-              <h2 class="text-[30px] font-bold">4200₽</h2>
-              <p class="mt-2">/24 часа</p>
-            </div>
-            <ul class="px-auto">
-              <li class="flex gap-2 items-center mb-2">
-                <img src="./images/image copy 2.png" alt="" />24 часа доступа к
-                чату с психологом
-              </li>
-              <li class="flex gap-2 items-center mb-2">
-                <img src="./images/image copy 2.png" alt="" />Аудио сообщения
-              </li>
-            </ul>
-            <button class="text-[#00B9B6] bg-[white] py-2 px-5 rounded-xl">
-              Перейти
-            </button>
-          </div>
-          <div class="">
-            <div
-              class="max-w-[600px] mx-auto mt-4 py-4 w-full rounded-[20px] bg-[#00B9B6] gap-[5px] p-5"
-            >
-              <p class="text-white">Аудио/Видео сессии</p>
-              <div class="flex items-center">
-                <h1 class="text-[30px] text-[white] font-bold">49₽</h1>
-                <p class="text-white mt-2">/1 минута</p>
-              </div>
-              <ul class="px-auto">
-                <li class="text-white flex gap-2 items-center mb-2">
-                  <img
-                    class="max-w-[20px]"
-                    src="./images/image copy 6.png"
-                    alt=""
-                  />24 часа доступа к чату с психологом
-                </li>
-                <li class="text-white flex gap-2 items-center mb-2">
-                  <img
-                    class="max-w-[20px]"
-                    src="./images/image copy 6.png"
-                    alt=""
-                  />Аудио сообщения
-                </li>
-              </ul>
-              <div class="flex items-center gap-4 max-[520px]:block">
-                <img
-                  class="max-[520px]:max-w-[200px] max-[520px]:h-[30px] max-w-[300px] w-full h-[40px]"
-                  src="./images/image copy 7.png"
-                  alt=""
-                />
-                <button
-                  class="text-[#00B9B6] mt-2 bg-[white] py-2 px-5 rounded-xl"
-                >
-                  Перейти
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section>
-        <div
-          class="max-[985px]:block max-w-[1236px] w-full mx-auto flex mt-[30px] items-center"
-        >
-          <div class="px-auto">
-            <h2 class="text-[30px] font-bold">
-              Скачайте бесплатно приложение SPEAK
+          <div>
+            <h2 class="text-2xl font-bold text-balance md:text-3xl">
+              Преимущества онлайн сессий с психологом
             </h2>
-            <div class="flex items-center mx-auto">
-              <img
-                class="max-w-[140px] w-full"
-                src="./images/logo2.png"
-                alt=""
-              />
-              <div class="pb-5">
-                <p class="font-bold text-[#00B9B6] text-[20px]">Speak</p>
-                <p>онлайн сессии с психологом доступно для iOS и Android</p>
-              </div>
-            </div>
-            <div class="flex items-center gap-[30px] px-auto">
-              <div
-                class="flex items-center bg-blue-950 rounded-[10px] p-2 gap-5 text-white max-w-[300px]"
-              >
-                <img src="./images/olma.png" alt="" />
-                <div class="mx-auto">
-                  <p class="">Download on the</p>
-                  <h2 class="block font-bold text-[18px]">App Store</h2>
-                </div>
-              </div>
-              <div
-                class="flex items-center bg-blue-950 rounded-[10px] p-2 gap-5 text-white max-w-[300px]"
-              >
-                <img src="./images/image copy.png" alt="" />
-                <div class="">
-                  <p class="">Get in on</p>
-                  <h2 class="block font-bold text-[18px]">Google Play</h2>
-                </div>
-              </div>
-            </div>
+            <h3 class="mt-5 text-xl font-bold">Занимайтесь где и как удобно</h3>
+            <p>Дома или в поездке и в любом часовом поясе</p>
+            <h3 class="mt-5 text-xl font-bold">
+              Меньше забот — больше мотивации
+            </h3>
+            <p>Не тратьте время на дорогу и управляйте</p>
+            <h3 class="mt-5 text-xl font-bold">Доверяйте себе</h3>
+            <p>Выбирайте среди проверенных психологов</p>
           </div>
+        </div>
+      </section>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid items-center gap-10 lg:grid-cols-2"
+      >
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-balance md:text-3xl">
+            Как мы отбираем специалистов?
+          </h2>
+          <p class="mt-2 mb-6 text-brand">
+            Отбор проходят меньше 10% специалистов
+          </p>
+          <ul class="space-y-4">
+            <li class="rounded-2xl border border-base-300 p-5">
+              <h3 class="text-xl font-bold">Документы об образовании</h3>
+              <p class="mt-1">
+                Обязательно иметь высшее психологическое образование и
+                сертификаты для ведения психотерапии
+              </p>
+            </li>
+            <li class="rounded-2xl border border-base-300 p-5">
+              <h3 class="text-xl font-bold">Документы об образовании</h3>
+              <p class="mt-1">
+                Обязательно иметь высшее психологическое образование и
+                сертификаты для ведения психотерапии
+              </p>
+            </li>
+            <li class="rounded-2xl border border-base-300 p-5">
+              <h3 class="text-xl font-bold">Документы об образовании</h3>
+              <p class="mt-1">
+                Обязательно иметь высшее психологическое образование и
+                сертификаты для ведения психотерапии
+              </p>
+            </li>
+          </ul>
+        </div>
+        <img
+          class="mx-auto w-full max-w-[500px]"
+          src="./images/image copy 5.png"
+          alt=""
+        />
+      </section>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid items-center gap-10 text-center lg:grid-cols-[2fr_1fr]"
+      >
+        <img
+          class="mx-auto w-full max-w-[700px]"
+          src="./images/image.png"
+          alt=""
+        />
+        <div class="grid gap-8 sm:grid-cols-3 lg:grid-cols-1">
+          <div>
+            <p class="text-4xl font-bold text-[#c27c00]">900 +</p>
+            <p>регистраций вчера</p>
+          </div>
+          <div>
+            <p class="text-4xl font-bold text-[#c27c00]">75 000 +</p>
+            <p>проведено сессий</p>
+          </div>
+          <div>
+            <p class="text-4xl font-bold text-[#c27c00]">354 +</p>
+            <p>психологов</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid gap-5 md:grid-cols-2"
+      >
+        <div class="flex items-center gap-4 rounded-2xl bg-base-200 p-5">
+          <img class="w-[60px] shrink-0" src="./images/calendar.png" alt="" />
+          <div>
+            <h3 class="text-2xl font-bold">Подбор</h3>
+            <p>Подбор с возможностью бронирования сессии на будущее</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 rounded-2xl bg-base-200 p-5">
+          <img class="w-[60px] shrink-0" src="./images/calendar2.png" alt="" />
+          <div>
+            <h3 class="text-2xl font-bold">Подбор</h3>
+            <p>Подбор с возможностью начала сессии “здесь и сейчас”</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid items-stretch gap-6 md:grid-cols-2"
+        id="prices"
+      >
+        <div class="flex flex-col rounded-3xl bg-[#00B9B61A] p-6">
+          <p>24 часа чата</p>
+          <p class="my-3">
+            <span class="text-4xl font-bold">4200₽</span> /24 часа
+          </p>
+          <ul class="mb-6 space-y-2">
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>24 часа доступа к чату с психологом</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 2.png"
+                alt=""
+              /><span>Аудио сообщения</span>
+            </li>
+          </ul>
+          <a class="btn mt-auto border-0 bg-white text-brand" href="#contact"
+            >Перейти</a
+          >
+        </div>
+        <div class="flex flex-col rounded-3xl bg-brand p-6 text-white">
+          <p>Аудио/Видео сессии</p>
+          <p class="my-3">
+            <span class="text-4xl font-bold">49₽</span> /1 минута
+          </p>
+          <ul class="mb-6 space-y-2">
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 6.png"
+                alt=""
+              /><span>24 часа доступа к чату с психологом</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <img
+                class="mt-1 w-5 shrink-0"
+                src="./images/image copy 6.png"
+                alt=""
+              /><span>Аудио сообщения</span>
+            </li>
+          </ul>
           <img
-            class="max-w-[500px] mt-5 mx-auto w-full"
-            src="./images/tel.png"
+            class="mb-4 h-10 max-w-full self-start object-contain"
+            src="./images/image copy 7.png"
             alt=""
           />
+          <a class="btn mt-auto border-0 bg-white text-brand" href="#contact"
+            >Перейти</a
+          >
         </div>
       </section>
-      <section>
-        <div
-          class="max-[705px]:block max-w-[1236px] w-full mx-auto flex items-center gap-[50px]"
-        >
-          <div class="flex gap-3">
-            <img class="h-[100px]" src="./images/avatar.png" alt="" />
-            <div class="max-w-[400px]">
-              <p>Sophia Jones</p>
-              <h4 class="font-bold text-[18px]">Teacher</h4>
-              <p>
-                After just 2 months, Speak has already made such an impact on my
-                life. It has helped me develop manageable solutions to feelings
-                of stress, anxiety, and overwhelm. Speaker helped me navigate
-                the difficult stages of grief after losing my mom, with
-              </p>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid items-center gap-10 text-center lg:grid-cols-2 lg:text-left"
+      >
+        <div>
+          <h2 class="text-2xl font-bold text-balance md:text-3xl">
+            Скачайте бесплатно приложение SPEAK
+          </h2>
+          <div
+            class="my-5 flex items-center justify-center gap-3 lg:justify-start"
+          >
+            <img
+              class="w-full max-w-[110px]"
+              src="./images/logo2.png"
+              alt="Speak"
+            />
+            <div class="text-left">
+              <p class="text-xl font-bold text-brand">Speak</p>
+              <p>онлайн сессии с психологом доступно для iOS и Android</p>
             </div>
           </div>
-          <div class="flex gap-3 mt-10">
-            <img class="h-[100px]" src="./images/avatar2.png" alt="" />
-            <div class="max-w-[400px]">
-              <p>Jay K. Braun</p>
-              <h4 class="font-bold text-[18px]">Artist</h4>
-              <p>
-                After just 2 months, Speak has already made such an impact on my
-                life. It has helped me develop manageable solutions to feelings
-                of stress, anxiety, and overwhelm. Speaker helped me navigate
-                the difficult stages of grief after losing my mom, with
-                compassion and
-              </p>
-            </div>
+          <div class="flex flex-wrap justify-center gap-4 lg:justify-start">
+            <a
+              class="flex min-w-[180px] items-center gap-4 rounded-xl bg-blue-950 px-4 py-2 text-white transition hover:-translate-y-1"
+              href="#"
+            >
+              <img src="./images/olma.png" alt="" /><span
+                ><span class="block text-xs">Download on the</span
+                ><span class="block text-lg font-bold">App Store</span></span
+              >
+            </a>
+            <a
+              class="flex min-w-[180px] items-center gap-4 rounded-xl bg-blue-950 px-4 py-2 text-white transition hover:-translate-y-1"
+              href="#"
+            >
+              <img src="./images/image copy.png" alt="" /><span
+                ><span class="block text-xs">Get it on</span
+                ><span class="block text-lg font-bold">Google Play</span></span
+              >
+            </a>
           </div>
         </div>
+        <img
+          class="mx-auto w-full max-w-[500px]"
+          src="./images/tel.png"
+          alt="Приложение Speak на телефоне"
+        />
       </section>
-      <section>
-        <div class="max-[950px]:block max-w-[1236px] w-full mx-auto flex mt-5">
-          <div class="max-w-[600px] w-full mx-auto">
-            <h2 class="mb-5 text-[30px] font-bold">Детский психолог онлайн</h2>
-            <h3 class="font-bold">Чем поможет детский психолог онлайн?</h3>
+
+      <section
+        class="mx-auto w-full max-w-[1236px] px-5 grid gap-5 lg:grid-cols-2"
+      >
+        <figure class="flex items-start gap-4 rounded-2xl bg-base-200 p-5">
+          <img
+            class="h-[80px] sm:h-[100px]"
+            src="./images/avatar.png"
+            alt="Sophia Jones"
+          />
+          <figcaption lang="en">
+            <p>Sophia Jones</p>
+            <p class="text-lg font-bold">Teacher</p>
+            <blockquote class="mt-2">
+              After just 2 months, Speak has already made such an impact on my
+              life. It has helped me develop manageable solutions to feelings of
+              stress, anxiety, and overwhelm. Speaker helped me navigate the
+              difficult stages of grief after losing my mom, with…
+            </blockquote>
+          </figcaption>
+        </figure>
+        <figure class="flex items-start gap-4 rounded-2xl bg-base-200 p-5">
+          <img
+            class="h-[80px] sm:h-[100px]"
+            src="./images/avatar2.png"
+            alt="Jay K. Braun"
+          />
+          <figcaption lang="en">
+            <p>Jay K. Braun</p>
+            <p class="text-lg font-bold">Artist</p>
+            <blockquote class="mt-2">
+              After just 2 months, Speak has already made such an impact on my
+              life. It has helped me develop manageable solutions to feelings of
+              stress, anxiety, and overwhelm. Speaker helped me navigate the
+              difficult stages of grief after losing my mom, with compassion
+              and…
+            </blockquote>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="mx-auto w-full max-w-[1236px] px-5" id="blog">
+        <h2 class="text-2xl font-bold text-balance md:text-3xl mb-6">
+          Детский психолог онлайн
+        </h2>
+        <div class="grid gap-10 leading-relaxed lg:grid-cols-2">
+          <div class="space-y-3">
+            <h3 class="pt-3 text-lg font-bold">
+              Чем поможет детский психолог онлайн?
+            </h3>
             <p>
               Каждый родитель хочет, чтобы его ребенок рос сильной
               уравновешенной личностью. Мы понимаем, что именно в детстве
@@ -469,7 +510,7 @@
               вам? На эти и другие вопросы поможет ответить детский психолог
               онлайн.
             </p>
-            <h3 class="font-bold">
+            <h3 class="pt-3 text-lg font-bold">
               Преимущества онлайн-консультации детского психолога
             </h3>
             <p>
@@ -480,14 +521,14 @@
               с незнакомым человеком лично, онлайн-связь в этом случае упростит
               дело.
             </p>
-            <h3 class="font-bold">
+            <h3 class="pt-3 text-lg font-bold">
               Когда нужна помощь детского психолога онлайн?
             </h3>
             <p>
               Онлайн-консультация детского психолога может быть полезна, если у
               вас есть вопросы по таким темам, как:
             </p>
-            <ul>
+            <ul class="list-disc space-y-1 pl-5">
               <li>Плохая успеваемость;</li>
               <li>Стеснительность;</li>
               <li>Цифровая зависимость;</li>
@@ -496,7 +537,7 @@
               <li>Возрастной кризис;</li>
             </ul>
           </div>
-          <div class="max-w-[600px] mx-auto">
+          <div class="space-y-3">
             <p>
               На первом сеансе обычно присутствует родитель или опекун, а также
               сам «виновник торжества». Следующие сеансы могут быть и без
@@ -512,7 +553,9 @@
               картины, не пугайтесь, это нормально. Таким образом, вы оба
               сможете исключить какие-либо диагнозы
             </p>
-            <h3 class="font-bold">О чем поговорить с детским психологом?</h3>
+            <h3 class="pt-3 text-lg font-bold">
+              О чем поговорить с детским психологом?
+            </h3>
             <p>
               Родители малышей часто обращаются с вопросами об адаптации в
               детском саду. Есть тревожные мамы, которые сомневаются, стоит ли
@@ -537,5 +580,13 @@
         </div>
       </section>
     </main>
+
+    <footer
+      class="flex flex-col items-center gap-2 bg-neutral p-10 text-center text-neutral-content"
+      id="contact"
+    >
+      <p class="text-xl font-bold">Speak</p>
+      <p>онлайн сессии с психологом доступно для iOS и Android</p>
+    </footer>
   </body>
 </html>
